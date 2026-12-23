@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin — City of Light</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginView" class="login-wrap">
+  <form id="loginForm" class="login-card">
+    <div class="brand-flame" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 2C9 6 7 9 7 12.5 7 16.5 9.2 19 12 19s5-2.5 5-6.5C17 9 15 6 12 2z" fill="currentColor"/></svg>
+    </div>
+    <h1>City of Light</h1>
+    <p class="sub">Admin Dashboard</p>
+    <input type="password" id="passwordInput" placeholder="Admin password" required>
+    <button type="submit" class="btn btn-gold">Log In</button>
+    <p class="form-status" id="loginStatus"></p>
+  </form>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashView" class="dash hidden">
+  <header class="dash-header">
+    <div class="brand">
+      <span class="brand-flame" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 2C9 6 7 9 7 12.5 7 16.5 9.2 19 12 19s5-2.5 5-6.5C17 9 15 6 12 2z" fill="currentColor"/></svg>
+      </span>
+      <span>City of Light — Admin</span>
+    </div>
+    <div class="header-actions">
+      <a class="view-site" href="/" target="_blank">View Site ↗</a>
+      <button class="btn btn-outline" id="logoutBtn">Log Out</button>
+    </div>
+  </header>
+
+  <main class="dash-main">
+    <nav class="tabs">
+      <button class="tab active" data-tab="prayers">
+        Prayer Requests <span class="badge" id="prayerBadge">0</span>
+      </button>
+      <button class="tab" data-tab="subs">
+        Subscribers <span class="badge" id="subBadge">0</span>
+      </button>
+    </nav>
+
+    <section id="prayersPanel" class="panel">
+      <div class="list" id="prayersList"></div>
+    </section>
+
+    <section id="subsPanel" class="panel hidden">
+      <div class="list" id="subsList"></div>
+    </section>
+  </main>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

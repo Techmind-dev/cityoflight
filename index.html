@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>City of Light — God Is There</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#home" class="brand">
+      <span class="brand-flame" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 2C9 6 7 9 7 12.5 7 16.5 9.2 19 12 19s5-2.5 5-6.5C17 9 15 6 12 2z" fill="currentColor"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>City of Light</strong>
+        <small>(God Is There)</small>
+      </span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#features">Features</a>
+      <a href="#events">Events</a>
+      <a href="#media">Media</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO CAROUSEL -->
+<section class="hero" id="home">
+  <div class="hero-slides" id="heroSlides">
+    <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1473177104440-ffee2f376098?auto=format&fit=crop&w=1600&q=80')">
+      <div class="hero-overlay"></div>
+      <div class="hero-text">
+        <p class="eyebrow eyebrow-light">Every First Saturday of the Month</p>
+        <h1>Prepare to Meet<br><span class="gold">Your God</span></h1>
+        <a href="#prayer" class="btn btn-gold">Get Retreat Reminders</a>
+      </div>
+    </div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1543946207-39bd91e70ca7?auto=format&fit=crop&w=1600&q=80')">
+      <div class="hero-overlay"></div>
+      <div class="hero-text">
+        <p class="eyebrow eyebrow-light">A Sanctuary of His Presence</p>
+        <h1>City of Light<br><span class="gold">International Retreat</span></h1>
+        <a href="#about" class="btn btn-gold">Discover Our Story</a>
+      </div>
+    </div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=1600&q=80')">
+      <div class="hero-overlay"></div>
+      <div class="hero-text">
+        <p class="eyebrow eyebrow-light">Isaiah 60:1</p>
+        <h1>Arise, Shine —<br><span class="gold">Your Light Has Come</span></h1>
+        <a href="#events" class="btn btn-gold">See Upcoming Events</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="hero-arrow hero-arrow-left" id="heroPrev" aria-label="Previous slide">←</button>
+  <button class="hero-arrow hero-arrow-right" id="heroNext" aria-label="Next slide">→</button>
+
+  <div class="hero-dots" id="heroDots">
+    <button class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+    <button class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+    <button class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
+  </div>
+
+  <div class="divider-flame" aria-hidden="true"></div>
+</section>
+
+<!-- COUNTDOWN STRIP -->
+<section class="countdown-strip reveal">
+  <p class="eyebrow">Prepare to Meet Your God starts in</p>
+  <div class="countdown" id="countdown" aria-label="Countdown to next retreat">
+    <div class="cd-block"><span id="cd-days">00</span><label>Days</label></div>
+    <div class="cd-block"><span id="cd-hours">00</span><label>Hours</label></div>
+    <div class="cd-block"><span id="cd-mins">00</span><label>Minutes</label></div>
+    <div class="cd-block"><span id="cd-secs">00</span><label>Seconds</label></div>
+  </div>
+  <blockquote class="hero-quote">
+    "For the earth shall be filled with the knowledge of the glory of the Lord."
+    <cite>— Habakkuk 2:14</cite>
+  </blockquote>
+</section>
+
+<!-- MOTTO -->
+<section class="motto reveal">
+  <p class="eyebrow">Our Motto</p>
+  <h2 class="serif">City of Light</h2>
+  <p class="motto-yoruba">Ìwọ ni ìmọ́lẹ̀ mi, Olúwa, ti sọ òkùnkùn mi di ìmọ́lẹ̀.</p>
+  <p class="motto-en">Thou art my light; the Lord has turn my darkness to light.</p>
+  <p class="motto-ref">— 2 Samuel 22:29</p>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <p class="eyebrow reveal">Who We Are</p>
+  <h2 class="serif reveal">About Us</h2>
+
+  <div class="card reveal">
+    <p>City of Light International Retreat Ministry is a sanctuary where the glory of God dwells. We exist to raise a generation that walks in the light of His presence, revealing Christ to the world.</p>
+  </div>
+
+  <div class="card reveal">
+    <h3 class="card-title"><span class="icon">↺</span> History</h3>
+    <p><strong>Founded over two decades ago,</strong> City of Light began as a small prayer group of seven men in the Apostolic Church, Offa. It later metamorphosed into a non-denominational prayer group, but with the sound teachings and undiluted doctrines of our Lord Jesus Christ. The sole aim of this prayer group is to bring up true Christian families that will wage war against sin across the globe, regardless of religious, cultural, denominational and linguistic affiliations.</p>
+  </div>
+
+  <div class="grid-3">
+    <div class="card reveal">
+      <h3 class="card-title"><span class="icon">◎</span> Mission</h3>
+      <p>To bring people into life-changing encounters with God through prayer, worship and the Word.</p>
+    </div>
+    <div class="card reveal">
+      <h3 class="card-title"><span class="icon">🏛</span> Objectives</h3>
+      <ul class="check-list">
+        <li>To wage war against sin at all cost.</li>
+        <li>To wage war against youthful lust.</li>
+        <li>To build Christian families.</li>
+        <li>To wage war against loud, excessive fashion, makeup and ungodly dressing.</li>
+        <li>To preach the gospel of our Lord Jesus across the globe.</li>
+        <li>To enthrone peace and unity in the church of God.</li>
+        <li>To be in high places, ruling with the mandate of Christ.</li>
+      </ul>
+    </div>
+    <div class="card reveal">
+      <h3 class="card-title"><span class="icon">📖</span> Doctrine</h3>
+      <ul class="check-list">
+        <li>We believe the Bible is the inspired Word of God and our final authority.</li>
+        <li>Prayer is powerful and essential for spiritual growth and breakthrough.</li>
+        <li>Salvation comes only through faith in Jesus Christ.</li>
+        <li>God still heals and restores lives today.</li>
+        <li>The Holy Spirit empowers believers for victorious living and service.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section section-dark" id="features">
+  <p class="eyebrow eyebrow-light reveal">What We Carry</p>
+  <h2 class="serif gold-text reveal">Features</h2>
+
+  <div class="feature-grid">
+    <div class="feature reveal"><span class="f-icon">🙏</span><h3>Prayer</h3><p>Corporate and personal prayer that ushers in God's presence and breakthrough.</p></div>
+    <div class="feature reveal"><span class="f-icon">📖</span><h3>Word of God</h3><p>Solid Bible teaching that transforms lives and shapes destiny.</p></div>
+    <div class="feature reveal"><span class="f-icon">💗</span><h3>Divine Healing</h3><p>Power encounters where bodies and hearts are restored.</p></div>
+    <div class="feature reveal"><span class="f-icon">⚡</span><h3>Deliverance</h3><p>Freedom ministry releasing people into full spiritual liberty.</p></div>
+    <div class="feature reveal"><span class="f-icon">🎵</span><h3>Praise</h3><p>Heavenly worship leading to deep encounters with God.</p></div>
+    <div class="feature reveal"><span class="f-icon">🛡</span><h3>Salvation</h3><p>Experience the saving grace of Jesus Christ and new life in Him.</p></div>
+    <div class="feature reveal"><span class="f-icon">👥</span><h3>Fellowship</h3><p>Warm community and discipleship for growth and support.</p></div>
+    <div class="feature reveal"><span class="f-icon">🎙</span><h3>Worship</h3><p>Spirit-filled worship that draws you closer to God's heart.</p></div>
+  </div>
+
+  <!-- Testimonies -->
+  <div class="carousel-wrap reveal">
+    <h3 class="serif gold-text center">Testimonies of His Presence</h3>
+    <div class="carousel" id="testimonyCarousel">
+      <div class="carousel-track" id="testimonyTrack">
+        <blockquote class="testimony"><p>"God healed me completely during the retreat. Glory to His name!"</p><cite>Grace — Kwara State</cite></blockquote>
+        <blockquote class="testimony"><p>"I came in bondage and left in total freedom. City of Light is truly a sanctuary."</p><cite>Daniel — Lagos State</cite></blockquote>
+        <blockquote class="testimony"><p>"The Word ministered at the retreat repositioned my marriage and my walk with God."</p><cite>Esther — Ogun State</cite></blockquote>
+      </div>
+    </div>
+    <div class="carousel-controls">
+      <button class="circle-btn" data-target="testimonyTrack" data-dir="-1" aria-label="Previous testimony">←</button>
+      <button class="circle-btn" data-target="testimonyTrack" data-dir="1" aria-label="Next testimony">→</button>
+    </div>
+  </div>
+
+  <!-- Daily Verse -->
+  <div class="daily-verse reveal">
+    <p class="eyebrow eyebrow-light center">Daily Verse</p>
+    <blockquote>"Arise, shine, for your light has come, and the glory of the Lord rises upon you." <cite>— Isaiah 60:1</cite></blockquote>
+  </div>
+
+  <!-- Prayer Request -->
+  <div class="prayer-form-wrap reveal" id="prayer">
+    <form class="prayer-form" id="prayerForm">
+      <h3 class="serif">Submit a Prayer Request</h3>
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="text" name="topic" placeholder="Prayer Topic">
+      <textarea rows="4" name="message" placeholder="Your Prayer Request"></textarea>
+      <button type="submit" class="btn btn-gold">Send Request</button>
+      <p class="form-status" id="prayerStatus"></p>
+    </form>
+  </div>
+
+  <!-- Leadership -->
+  <div class="carousel-wrap reveal">
+    <h3 class="serif gold-text center">Our Leadership &amp; Team</h3>
+    <div class="carousel" id="leaderCarousel">
+      <div class="carousel-track" id="leaderTrack">
+        <div class="leader-card">
+          <p class="leader-role">Prayer Coordinator</p>
+          <p class="leader-name">Joshua Adesokan</p>
+          <blockquote>"We have witnessed countless miracles through united prayer at City of Light."</blockquote>
+        </div>
+        <div class="leader-card">
+          <p class="leader-role">Worship Coordinator</p>
+          <p class="leader-name">Joseph Joshua</p>
+          <blockquote>"When we lift our voices together, the atmosphere changes — heaven comes down."</blockquote>
+        </div>
+        <div class="leader-card">
+          <p class="leader-role">prophet</p>
+          <p class="leader-name">Evangelist Oloruntoba</p>
+          <blockquote>"Our calling is simple: to keep the light burning so others can find their way home."</blockquote>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-controls">
+      <button class="circle-btn" data-target="leaderTrack" data-dir="-1" aria-label="Previous leader">←</button>
+      <button class="circle-btn" data-target="leaderTrack" data-dir="1" aria-label="Next leader">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="section" id="events">
+  <p class="eyebrow reveal">Mark Your Calendar</p>
+  <h2 class="serif reveal">Next Event Countdown</h2>
+
+  <div class="events-card reveal">
+    <p class="events-sub">Next Event Starts In:</p>
+
+    <div class="event-row">
+      <span class="bullet"></span>
+      <div>
+        <h4>Monthly Revival Meeting</h4>
+        <p>Every First Saturday — Prepare to Meet Your God</p>
+      </div>
+    </div>
+    <div class="event-row">
+      <span class="bullet"></span>
+      <div>
+        <h4>First Three Days of Every Month</h4>
+        <p>Deliverance from the bondage of sin.</p>
+      </div>
+    </div>
+    <div class="event-row">
+      <span class="bullet"></span>
+      <div>
+        <h4>June &amp; December Retreats</h4>
+        <p>4 days of renewal, worship and revival.</p>
+      </div>
+    </div>
+    <div class="event-row">
+      <span class="bullet"></span>
+      <div>
+        <h4>Ongoing Evangelism &amp; Outreach</h4>
+        <p>Reaching communities with the light of Christ.</p>
+      </div>
+    </div>
+
+    <div class="newsletter">
+      <h3 class="serif">Event Reminder &amp; Update</h3>
+      <p>Subscribe to our newsletter to get updates and reminders for every upcoming event.</p>
+      <form class="newsletter-form" id="subscribeForm">
+        <input type="email" name="email" placeholder="Enter your email" required>
+        <button type="submit" class="btn btn-navy">Subscribe</button>
+      </form>
+      <p class="form-status" id="subscribeStatus"></p>
+    </div>
+  </div>
+</section>
+
+<!-- MEDIA -->
+<section class="section section-dark" id="media">
+  <p class="eyebrow eyebrow-light reveal">Stay Connected</p>
+  <h2 class="serif gold-text reveal">Connect &amp; Join Us Live</h2>
+  <p class="center subtle reveal">Follow, subscribe, and join our vibrant online family!</p>
+
+  <div class="media-list">
+    <a href="#" class="media-link reveal"><span class="m-icon" style="color:#25D366">●</span> WhatsApp Group</a>
+    <a href="#" class="media-link reveal"><span class="m-icon" style="color:#229ED9">●</span> Listen Live on Telegram</a>
+    <a href="#" class="media-link reveal"><span class="m-icon" style="color:#E8584C">●</span> Listen Live on Mixlr</a>
+    <a href="#" class="media-link reveal"><span class="m-icon" style="color:#1877F2">●</span> Watch Live on Facebook</a>
+    <a href="#" class="media-link reveal"><span class="m-icon" style="color:#E8B64C">●</span> Follow us on Instagram</a>
+    <a href="#" class="media-link reveal"><span class="m-icon" style="color:#FF0000">●</span> Subscribe &amp; Watch on YouTube</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <p class="eyebrow reveal">Reach Out</p>
+  <h2 class="serif reveal">Contact Us</h2>
+
+  <div class="contact-card reveal">
+    <div class="contact-info">
+      <p><strong>Director's Phone:</strong> <a href="tel:+2348001234567">+2348001234567</a></p>
+      <p><strong>Email:</strong> <a href="mailto:cityoflight65@gmail.com">cityoflight65@gmail.com</a></p>
+      <p><strong>Address:</strong> Omilende Area, Kere Aje Village, via Igboonna, Kwara State, Nigeria.</p>
+    </div>
+
+    <div class="map-wrap">
+      <iframe
+        title="City of Light location map"
+        src="https://www.google.com/maps?q=Omilende+Area,+Kere+Aje+Village,+Igboonna,+Kwara+State,+Nigeria&output=embed"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <div class="reminder-box">
+      <h3 class="serif">Contact &amp; Reminder</h3>
+      <p>Reach out for prayer, partnership, or event info. We respond within 24 hours.</p>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq">
+    <h2 class="serif center reveal">Frequently Asked Questions</h2>
+
+    <div class="faq-item reveal">
+      <button class="faq-q">What is City of Light International Ministry? <span>+</span></button>
+      <div class="faq-a"><p>City of Light International Retreat Ministry is a non-denominational, Christ-centered ministry devoted to prayer, the Word, worship and discipleship — raising believers who walk in God's presence and reflect His light to the world.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-q">How often are retreats and events held? <span>+</span></button>
+      <div class="faq-a"><p>We hold a monthly revival meeting every first Saturday, a deliverance programme during the first three days of each month, and major retreats in June and December. Evangelism and outreach run continuously throughout the year.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-q">Can I submit a prayer request online? <span>+</span></button>
+      <div class="faq-a"><p>Yes. Use the prayer request form in the Features section to share your name, contact details and prayer topic, and our prayer team will stand with you in agreement.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-q">How do I get reminders and updates about upcoming events? <span>+</span></button>
+      <div class="faq-a"><p>Subscribe to our newsletter on the Events page, or join our WhatsApp, Telegram and other social channels under Media to receive timely reminders.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-q">Is there accommodation available during retreats? <span>+</span></button>
+      <div class="faq-a"><p>Basic on-site accommodation is available for our June and December retreats on a first-come, first-served basis. Please contact us in advance to make arrangements.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <nav class="footer-links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#events">Events</a>
+    <a href="#contact">Contact</a>
+    <a href="#media">Media</a>
+  </nav>
+  <p><a href="mailto:info@cityoflight.org">info@cityoflight.org</a> &nbsp;•&nbsp; <a href="tel:+2348060956645">+234 806 095 6645</a></p>
+  <p>Omilende Area, Kere Aje Village, Kwara State.</p>
+  <p class="copy">© 2025 City of Light International Retreat Ground. All Rights Reserved. &nbsp;•&nbsp; <a href="/admin.html">Admin</a></p>
+  <div class="marquee"><div class="marquee-inner">Stay connected for updates, reminders, and live events — God is there!&nbsp;&nbsp;&nbsp;&nbsp;Stay connected for updates, reminders, and live events — God is there!</div></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
